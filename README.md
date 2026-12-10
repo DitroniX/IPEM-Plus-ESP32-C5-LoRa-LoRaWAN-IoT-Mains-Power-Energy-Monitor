@@ -219,14 +219,11 @@ This is really exciting, especially for those who wish to have really remote sit
 
 ## **Purchase**
 
+Shop for IPEM Plus boards and check the DitroniX website for kit options, compatible DIN enclosures and display panels. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
-
-* DitroniX Shop - You may also pre-order, and order, via the http://ditronix.net 
-
-* eBay - Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk)
 Note only available on eBay when in stock.
-
 
 ## **Further Information**
 
