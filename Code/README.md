@@ -3,10 +3,12 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Arduino](Arduino/) | Arduino sketches (25 entry files). |
-| [PlatformIO](PlatformIO/) | PlatformIO project files and examples (5 entry files). |
+| [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+| [PlatformIO](PlatformIO/) | PlatformIO projects with a platformio.ini for target board, libraries, upload and serial settings. |
 <!-- /ditronix-code-index -->
 
 ** IPEM Plus ESP32-C5 LoRa LoRaWAN IoT Mains Power Energy Monitor **
