@@ -15,7 +15,7 @@ Read the chosen example’s README, configuration and source header before build
 
 ------------
 
-This folder contains [Example Source Code](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Example-Firmware).
+This folder contains [Example Source Code](https://ditronix.github.io/projects/ipem-plus/Example-Firmware.html).
 
   The purpose of the test code is to cycle through the various main functions of the board, as shown below, as part of board bring up testing.
 
