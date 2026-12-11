@@ -1,3 +1,14 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Arduino](Arduino/) | Arduino sketches (25 entry files). |
+| [PlatformIO](PlatformIO/) | PlatformIO project files and examples (5 entry files). |
+<!-- /ditronix-code-index -->
+
 ** IPEM Plus ESP32-C5 LoRa LoRaWAN IoT Mains Power Energy Monitor **
 
 ------------
@@ -54,4 +65,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
