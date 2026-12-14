@@ -82,6 +82,13 @@ These reports cover the named radio modules and the tests identified in each rep
 
 ## Product certification
 
+### Product declarations of conformity
+
+- [IPEM Plus declaration of conformity (2026)](https://docs.ditronix.net/declarations-of-conformity/IPEM%20Plus%20DoC%202026.pdf)
+
+See the [Compliance index](https://docs.ditronix.net/compliance/) for related records.
+
+
 ### Safety
 
 Before placing a board or finished product on the market, check the safety requirements for the country or market where it will be sold. If safety assessment or approval is required, include the applicable test reports, declaration of conformity and any required approvals in the product certification records for that board or finished product.
