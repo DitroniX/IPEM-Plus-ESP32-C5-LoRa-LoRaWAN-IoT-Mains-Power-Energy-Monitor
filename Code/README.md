@@ -3,10 +3,11 @@
 
 ## Reference documents
 
-- [CT clamps](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power---CT-Clamps)
-- [Rogowski coils](https://ditronix.github.io/projects/ipem-plus/AC-Current-and-Power---Rogowski-Coils)
-- [ATM90E36A firmware example values](https://ditronix.github.io/projects/ipem-plus/ATM90E36A-firmware-example-values)
-- [ATM90E36 register reference](https://ditronix.github.io/projects/ipem-plus/ATM90E36-Registers)
+- [Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
+- [CT clamps](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---CT-Clamps)
+- [Rogowski coils](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/AC-Current-and-Power---Rogowski-Coils)
+- [ATM90E36 register reference](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36-Registers)
+- [ATM90E36A firmware example values](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/ATM90E36A-firmware-example-values)
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
@@ -81,4 +82,3 @@ Code/
 ├── Arduino/
 ├── PlatformIO/
 ```
-
