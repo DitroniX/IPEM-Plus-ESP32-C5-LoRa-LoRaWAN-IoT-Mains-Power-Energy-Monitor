@@ -32,7 +32,7 @@ These reports cover the named radio modules and the tests identified in each rep
 
 ### Other regional documents
 
-- [ESP32-C5-WROOM-1 MIC 2412～2472MHz](ESP32-C5-WROOM-1%20MIC%202412%EF%BD%9E2472MHz.pdf)
+- [ESP32-C5-WROOM-1 MIC 2412～2472MHz](ESP32-C5-WROOM-1%20MIC%202412-2472MHz.pdf)
 - [ESP32-C5-WROOM-1 MIC 2484MHz](ESP32-C5-WROOM-1%20MIC%202484MHz.pdf)
 - [ESP32-C5-WROOM-1 MIC 5G](ESP32-C5-WROOM-1%20MIC%205G.pdf)
 - [ESP32-C5-WROOM-1 SRRC Certification](ESP32-C5-WROOM-1%20SRRC%20Certification.pdf)
@@ -45,7 +45,7 @@ These reports cover the named radio modules and the tests identified in each rep
 ### Other certification PDFs module reports
 
 - [ESP32-C5-WROOM-1 ANATEL](ESP32-C5-WROOM-1%20ANATEL.pdf)
-- [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U%C2%A0IC.pdf)
+- [ESP32-C5-WROOM-1U IC](ESP32-C5-WROOM-1U IC.pdf)
 
 ### RF test tools
 

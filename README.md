@@ -39,7 +39,7 @@ The **IPEM Plus** is a 'standalone board', where its ESP32-C5, interfaces with E
 
 It is totally down the user as to which option is taken. Firmware is developed for example using Arduino IDE, PlatformIO (VS Code), ESP-IDF or ESPHome. Other local/remote platforms which have been used also include LabVIEW and Zabbix. Using the LoRa integration, MQTT type messages could be integrated locally or remotely. 
 
-Using the [RS485 interface](https://ditronix.github.io/projects/ipem-plus/RS%E2%80%90485.html), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple **IPEM Plus** boards, and other RS485 devices, could sit on the same multi-point network.
+Using the [RS485 interface](https://ditronix.github.io/projects/ipem-plus/RS-485.html), messages could also be sent locally over a 'twisted pair', up to typical maximum distance of 1,200 meters (4000 feet). This is ideal for local hard wired installations where multiple **IPEM Plus** boards, and other RS485 devices, could sit on the same multi-point network.
 
 Configuration has been designed to be [flexible](https://ditronix.github.io/projects/ipem-plus/ABC-of-Set-Up-and-Configuration.html) but as easy as possible to implement using the [jumpers](https://ditronix.github.io/projects/ipem-plus/Jumper-Configurations.html).
 
