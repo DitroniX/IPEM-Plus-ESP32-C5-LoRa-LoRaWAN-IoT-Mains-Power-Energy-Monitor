@@ -8,13 +8,13 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-plus/)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/ipem-plus/)
 [![DitroniX Discussions](https://github.com/DitroniX/DitroniX/blob/main/Files/GitHub%20Discussions.png?raw=true)](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions)
 [![Compare DitroniX Mains Power IoT Energy Monitor Options](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/Compare%20DitroniX%20Energy%20Monitors.png)](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
-![IPEM Plus Preview](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Overview.png)
+![IPEM Plus Preview](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20-%20Overview.png)
 
 ## Welcome to IPEM Plus
 
@@ -25,7 +25,7 @@ The new **IPEM Plus** STEM board has been launched, with availability in early J
 ### ATM90E32 Variant
 An ATM90E32AS version of **IPEM Plus** could be provided, if required.
 
-![IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20ESP32-C5%20LoRa%20SX1262%20ATM90E36.png)
+![IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20ESP32-C5%20LoRa%20SX1262%20ATM90E36.png)
 
 ### Standalone or Integrated Remote
 
@@ -33,7 +33,7 @@ An ATM90E32AS version of **IPEM Plus** could be provided, if required.
 
 The **IPEM Plus** is a 'standalone board', where its ESP32-C5, interfaces with ESPHome firmware (as an example).. If preferred, you could easily send MQTT messages.  As it is ESP based, it will just power up and work.  No waiting to boot up.
 
-![IPEM Plus Terminal Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Terminal%20Connections.png)
+![IPEM Plus Terminal Connections](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20-%20Terminal%20Connections.png)
 
 **IPEM Plus** runs locally, or via Home Assistant, Domoticz etc., or via an IoT remote service. 
 
@@ -83,7 +83,7 @@ Following in the footsteps of the original popular [IPEM boards](https://github.
 ## [Compare Mains Power IoT Energy Monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 
 ## *Preview*
-![PREVIEW of IPEM Plus in DIN Enclosure Accessories](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20in%20DIN%20Enclosure%20(Accessories).png)
+![PREVIEW of IPEM Plus in DIN Enclosure Accessories](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20in%20DIN%20Enclosure%20(Accessories).png)
 
 ## User Interface
 
@@ -100,7 +100,7 @@ The ESP32-C5 MCU enables the **IPEM Plus** to run as a low power, reliable, self
 ### Current Monitoring and Interfaces
 Expanding the mains current sensors, either CT Clamps, or Rogowski Current Transformers, maybe connected. This allows for **IPEM Plus** to be used for both lower current Home systems and Industrial or commercial installations, which require higher current monitoring in hundreds of Amps.
 
-![IPEM Plus Current Monitors](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20Plus%20-%20Current%20Monitoring.png)
+![IPEM Plus Current Monitors](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Documents/Diagrams/IPEM%20Plus%20-%20Current%20Monitoring.png)
 
 
  - The accurate **[Atmel ATM90E36](https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46004-SE-M90E36A-Datasheet.pdf)** is used for Enhanced Poly-Phase High-Performance Wide-Span Energy Metering, with fast SPI data communications to an Espressif **ESP32-C5 MCU**.
@@ -236,8 +236,8 @@ Note only available on eBay when in stock.
 | Project resources | Community and support |
 | --- | --- |
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions) for questions and feedback |
-| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
-| [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
+| [Datasheets and information](Documents/) for hardware documentation | [Issues](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/issues) for bug reports and fixes |
+| [Certification](Documents/Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
 | [Project wiki](https://ditronix.github.io/projects/ipem-plus/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
@@ -257,3 +257,11 @@ Life is one long exciting learning curve, help others by setting the seed to kno
 <p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Repository folders
+
+- [Code](Code/) — firmware and examples.
+- [Documents](Documents/) — schematics, datasheets, guides, diagrams, jumper illustrations and certification.
+- [Images](Images/) — product photographs and branding.
+
+The Wiki and documentation website use the shared files in this repository.
