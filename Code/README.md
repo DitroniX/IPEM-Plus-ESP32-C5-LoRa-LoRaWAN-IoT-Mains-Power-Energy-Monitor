@@ -1,6 +1,16 @@
 <!-- ditronix-code-index -->
 ## Example index
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **IPEM Plus**. The available folders include `Arduino`, `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/ipem-plus/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-plus/Jumper-Configurations) · [Board devices](https://docs.ditronix.net/projects/ipem-plus/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-plus/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ## Reference documents
 
 - [Board devices and functions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/Board-Devices-and-Functions)
