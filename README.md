@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Getting started](https://docs.ditronix.net/projects/ipem-plus/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-plus/Jumper-Configurations) · [Board devices](https://docs.ditronix.net/projects/ipem-plus/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-plus/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions)
+[Getting started](https://docs.ditronix.net/projects/ipem-plus/ABC-of-Set-Up-and-Configuration) · [Jumper settings](https://docs.ditronix.net/projects/ipem-plus/Jumper-Configurations) · [Board devices](https://docs.ditronix.net/projects/ipem-plus/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/ipem-plus/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/ipem-plus/Updates) · [Discussions](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ## Reference documents
@@ -15,7 +15,6 @@
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor?tab=readme-ov-file#updates)
 
 ![IPEM Plus Preview](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/blob/main/Images/IPEM%20Plus%20-%20Overview.png)
 
